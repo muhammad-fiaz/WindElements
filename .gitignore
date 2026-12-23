@@ -12,7 +12,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -30,8 +29,6 @@ coverage/
 .nyc_output/
 
 # Environment
-.env
-.env.local
 
 # Components config (user-specific)
 components.json
@@ -40,7 +37,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -50,3 +46,4 @@ dist-ssr
 *.sln
 *.sw?
 docs\.vitepress\dist
+config.bat
